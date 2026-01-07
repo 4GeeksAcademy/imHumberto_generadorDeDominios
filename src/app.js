@@ -19,12 +19,7 @@ window.onload = function() {
         console.log(pronoun[i] + adj[a] + noun[n] + ".com")
       }
     }
-    
   }
-
-
-
-
 
 };
 
